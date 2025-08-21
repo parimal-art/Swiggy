@@ -1,0 +1,33 @@
+{
+  "name": "swiggy",
+  "version": "1.0.0",
+  "description": "this is swiggy clone by parimal maity",
+  "scripts": {
+    "test": "jest",
+    "start": "parcel index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/parimal-art/Swiggy.git"
+  },
+  "author": "Parimal Maity",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/parimal-art/Swiggy/issues"
+  },
+  "homepage": "https://github.com/parimal-art/Swiggy#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "browserslist": {
+  "production": [
+    "last 10 versions"
+  ],
+  "development": [
+    "last 1 chrome version",
+    "last 1 firefox version",
+    "last 1 safari version"
+  ]
+  }
+
+}
